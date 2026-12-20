@@ -1,0 +1,103 @@
+{
+    "window.commandCenter": false,
+
+    "workbench.iconTheme": "symbols",
+    "workbench.browser.showInTitleBar": false,
+    "workbench.layoutControl.enabled": false,
+    "workbench.navigationControl.enabled": false,
+    "workbench.activityBar.compact": true,
+    "workbench.activityBar.location": "bottom",
+    "workbench.editor.labelFormat": "short",
+    "workbench.startupEditor": "newUntitledFile",
+
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "chat.titleBar.signIn.enabled": false,
+    
+    "editor.renderLineHighlight": "gutter",
+    "editor.fontLigatures": true,
+    "editor.rulers": [80, 120],
+    "editor.lineNumbers": "relative",
+    "editor.tabSize": 4,
+    "editor.semanticHighlighting.enabled": false,
+
+    "explorer.confirmDelete": false,
+    "explorer.compactFolders": false,
+
+    "symbols.hidesExplorerArrows": true,
+
+    "codeTelescope.keybindings": {
+        "moveDown": "ctrl+j",
+        "moveUp": "ctrl+k",
+        "confirm": "enter",
+        "close": "escape",
+        "scrollUp": "ctrl+u",
+        "scrollDown": "ctrl+d",
+        "scrollLeft": "ctrl+h",
+        "scrollRight": "ctrl+l",
+        "promptDelete": "backspace"
+    },
+
+    "vim.leader": " ",
+    "vim.normalModeKeyBindings": [
+        {
+        "before": ["<leader>", "p", "v"],
+        "commands": [""]
+        },
+        {
+        "before": ["<leader>", "q"],
+        "commands": ["cursor-harpoon.gotoPreviousHarpoonEditor"]
+        },
+        {
+        "before": ["<leader>", "a"],
+        "commands": ["cursor-harpoon.addEditor"]
+        },
+        {
+        "before": ["<leader>", "e"],
+        "commands": ["cursor-harpoon.editEditors"]
+        },
+        {
+        "before": ["<leader>", "p", "e"],
+        "commands": ["cursor-harpoon.editorQuickPick"]
+        },
+        {
+        "before": ["<leader>", "d", "d"], 
+        "commands": ["cursor-harpoon.clearEditors"]
+        },
+        {
+        "before": ["<leader>", "n"], 
+        "commands": ["cursor-harpoon.navigateNextEditor"]
+        }, 
+        {
+        "before": ["<leader>", "n"], 
+        "commands": ["cursor-harpoon.navigatePreviousEditor"]
+        }, 
+        {
+        "before": ["<leader>", "'", "'"], 
+        "commands": ["cursor-harpoon.gotoPreviousHarpoonEditor"]
+        },
+        {
+        "before": ["<leader>", "1"],
+        "commands": ["cursor-harpoon.gotoEditor1"]
+        }, 
+        {
+        "before": ["<leader>", "3"],
+        "commands": ["cursor-harpoon.gotoEditor3"]
+        }, 
+        {
+        "before": ["<leader>", "p", "f" ], 
+        "commands": ["code-telescope.fuzzy.file"]
+        }, 
+        {
+        "before": ["<leader>", "p", "t"], 
+        "commands": ["code-telescope.fuzzy.wsText"]
+        }, 
+        {
+        "before": ["<leader>", "2"],
+        "commands": ["cursor-harpoon.gotoEditor2"]
+        }
+    ],
+    "window.menuBarVisibility": "compact",
+    "makefile.configureOnOpen": true,
+    "workbench.colorTheme": "Gruvbox Dark Hard",
+    "workbench.sideBar.location": "right"
+}
